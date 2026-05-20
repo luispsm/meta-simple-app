@@ -1,0 +1,23 @@
+This README file contains information on the contents of the meta-simple-app layer.
+
+Please see the corresponding sections below for details.
+
+Dependencies
+============
+
+  None
+
+Table of Contents
+=================
+
+  I. Adding the meta-sample layer to your build
+ II. Misc
+
+
+I. Adding the meta-simple app layer to your build
+=================================================
+
+Run 'bitbake-layers add-layer meta-simple-app'
+
+II. Misc
+========
